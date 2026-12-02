@@ -1,0 +1,55 @@
+[
+  {
+    "command_no": "2026-001",
+    "train_no": "G1024",
+    "issue_time": "08:30",
+    "effective_time": "09:00",
+    "content": "因区间施工，限速 120km/h",
+    "station": "甲站"
+  },
+  {
+    "command_no": "2026-002",
+    "train_no": "k 5 6",
+    "issue_time": "09:10",
+    "effective_time": "09:40",
+    "content": "临时变更股道　请确认",
+    "station": "乙站"
+  },
+  {
+    "command_no": "2026-001",
+    "train_no": "D221",
+    "issue_time": "10:00",
+    "effective_time": "10:30",
+    "content": "编号重复，应判为待人工复核",
+    "station": "甲站"
+  },
+  {
+    "command_no": "2026-003",
+    "train_no": "Z9",
+    "issue_time": "25:70",
+    "effective_time": "11:00",
+    "content": "时间格式错误",
+    "station": "丙站"
+  },
+  {
+    "command_no": "2026-004",
+    "train_no": "G88",
+    "issue_time": "12:00",
+    "effective_time": "11:00",
+    "content": "生效时间早于发令时间",
+    "station": "丁站"
+  },
+  {
+    "command_no": "2026-005",
+    "content": "缺车次与时间字段",
+    "station": "戊站"
+  },
+  {
+    "command_no": "2026-006",
+    "train_no": "X999",
+    "issue_time": "13:00",
+    "effective_time": "13:30",
+    "content": "车次格式不合法",
+    "station": "己站"
+  }
+]
